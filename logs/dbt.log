@@ -607,3 +607,266 @@ GROUP BY department
 [0m11:38:07.180496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c23a270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147adf930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1479e78f0>]}
 [0m11:38:07.180701 [debug] [MainThread]: Flushing usage events
 [0m11:38:07.304983 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:32:05.209935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108f29e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a72a990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a72a710>]}
+
+
+============================== 15:32:05.215696 | deb1cf55-dc97-4233-99b8-5de6d559ab05 ==============================
+[0m15:32:05.215696 [info ] [MainThread]: Running with dbt=1.12.6
+[0m15:32:05.216058 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'static_parser': 'True', 'hints_enabled': 'True', 'log_cache_events': 'False', 'debug': 'False', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'use_colors': 'True', 'no_print': 'None', 'quiet': 'False', 'profiles_dir': '/Users/Pippa/.dbt', 'write_json': 'True', 'printer_width': '80', 'log_format': 'default', 'invocation_command': 'dbt docs generate', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/Pippa/MEC/met-data-pipeline/logs', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None'}
+[0m15:32:05.852739 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:32:05.853241 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:32:05.853422 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:32:06.040348 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11b9b62c0>]}
+[0m15:32:06.072325 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c436360>]}
+[0m15:32:06.073190 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m15:32:06.149602 [debug] [MainThread]: checksum: 4505caf72fbeb87cdeefcde4129f8737b6b9bd8cb3396f863e829cfd3bfa78e4, vars: {}, profile: met_final_project, target: dev, version: 1.12.6
+[0m15:32:06.279417 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:32:06.279648 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:32:06.279779 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:32:06.284929 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a4a6650>]}
+[0m15:32:06.306956 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11c2ced50>]}
+[0m15:32:06.307207 [info ] [MainThread]: Found 3 models, 12 data tests, 679 macros
+[0m15:32:06.307370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a4e0e50>]}
+[0m15:32:06.308554 [info ] [MainThread]: 
+[0m15:32:06.308719 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:32:06.308844 [info ] [MainThread]: 
+[0m15:32:06.309079 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m15:32:06.311221 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB_MET_OBJECTS'
+[0m15:32:06.323915 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m15:32:06.324093 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show objects in DBT_DB.MET_OBJECTS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */;
+[0m15:32:06.324222 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:32:09.815253 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 3.491 seconds
+[0m15:32:09.826018 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m15:32:09.826658 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show user functions in DBT_DB.MET_OBJECTS
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */
+[0m15:32:10.221345 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.394 seconds
+[0m15:32:10.228413 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'deb1cf55-dc97-4233-99b8-5de6d559ab05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a4c6340>]}
+[0m15:32:10.234779 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_art
+[0m15:32:10.235538 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_MET_OBJECTS, now model.met_final_project.dim_art)
+[0m15:32:10.236073 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_art
+[0m15:32:10.243549 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_art"
+[0m15:32:10.244696 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_art
+[0m15:32:10.245544 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_art
+[0m15:32:10.245968 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_artists
+[0m15:32:10.246503 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_art, now model.met_final_project.dim_artists)
+[0m15:32:10.247037 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_artists
+[0m15:32:10.248054 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_artists"
+[0m15:32:10.249002 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_artists
+[0m15:32:10.250606 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_artists
+[0m15:32:10.251029 [debug] [Thread-2 (]: Began running node model.met_final_project.fct_department
+[0m15:32:10.251476 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_artists, now model.met_final_project.fct_department)
+[0m15:32:10.251890 [debug] [Thread-2 (]: Began compiling node model.met_final_project.fct_department
+[0m15:32:10.253930 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.fct_department"
+[0m15:32:10.254558 [debug] [Thread-2 (]: Began executing node model.met_final_project.fct_department
+[0m15:32:10.255156 [debug] [Thread-2 (]: Finished running node model.met_final_project.fct_department
+[0m15:32:10.255511 [debug] [Thread-2 (]: Began running node test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1
+[0m15:32:10.255878 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.fct_department, now test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1)
+[0m15:32:10.256218 [debug] [Thread-2 (]: Began compiling node test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1
+[0m15:32:10.268799 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1"
+[0m15:32:10.269504 [debug] [Thread-2 (]: Began executing node test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1
+[0m15:32:10.270026 [debug] [Thread-2 (]: Finished running node test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1
+[0m15:32:10.270332 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_art_department.bc32c29a21
+[0m15:32:10.270645 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.accepted_values_dim_art_isPublicDomain__0__1.95f301d5d1, now test.met_final_project.not_null_dim_art_department.bc32c29a21)
+[0m15:32:10.270897 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_art_department.bc32c29a21
+[0m15:32:10.280024 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_art_department.bc32c29a21"
+[0m15:32:10.280710 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_art_department.bc32c29a21
+[0m15:32:10.281165 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_art_department.bc32c29a21
+[0m15:32:10.281430 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152
+[0m15:32:10.281714 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_art_department.bc32c29a21, now test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152)
+[0m15:32:10.281981 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152
+[0m15:32:10.286397 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152"
+[0m15:32:10.286806 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152
+[0m15:32:10.287194 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152
+[0m15:32:10.287423 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_art_object_id.1438061cde
+[0m15:32:10.287660 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_art_isPublicDomain.919d82c152, now test.met_final_project.not_null_dim_art_object_id.1438061cde)
+[0m15:32:10.287862 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_art_object_id.1438061cde
+[0m15:32:10.291995 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_art_object_id.1438061cde"
+[0m15:32:10.292352 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_art_object_id.1438061cde
+[0m15:32:10.292695 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_art_object_id.1438061cde
+[0m15:32:10.292895 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_art_title.5eb8cad32d
+[0m15:32:10.293105 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_art_object_id.1438061cde, now test.met_final_project.not_null_dim_art_title.5eb8cad32d)
+[0m15:32:10.293294 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_art_title.5eb8cad32d
+[0m15:32:10.297381 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_art_title.5eb8cad32d"
+[0m15:32:10.297733 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_art_title.5eb8cad32d
+[0m15:32:10.298076 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_art_title.5eb8cad32d
+[0m15:32:10.298285 [debug] [Thread-2 (]: Began running node test.met_final_project.unique_dim_art_object_id.c73d0b32cc
+[0m15:32:10.298495 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_art_title.5eb8cad32d, now test.met_final_project.unique_dim_art_object_id.c73d0b32cc)
+[0m15:32:10.298673 [debug] [Thread-2 (]: Began compiling node test.met_final_project.unique_dim_art_object_id.c73d0b32cc
+[0m15:32:10.303508 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.unique_dim_art_object_id.c73d0b32cc"
+[0m15:32:10.303825 [debug] [Thread-2 (]: Began executing node test.met_final_project.unique_dim_art_object_id.c73d0b32cc
+[0m15:32:10.304143 [debug] [Thread-2 (]: Finished running node test.met_final_project.unique_dim_art_object_id.c73d0b32cc
+[0m15:32:10.304329 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed
+[0m15:32:10.304524 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.unique_dim_art_object_id.c73d0b32cc, now test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed)
+[0m15:32:10.304692 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed
+[0m15:32:10.308112 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed"
+[0m15:32:10.308415 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed
+[0m15:32:10.308709 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed
+[0m15:32:10.308881 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5
+[0m15:32:10.309062 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_artists_artistAlphaSort.a8efc658ed, now test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5)
+[0m15:32:10.309221 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5
+[0m15:32:10.312719 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5"
+[0m15:32:10.313023 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5
+[0m15:32:10.313331 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5
+[0m15:32:10.313514 [debug] [Thread-2 (]: Began running node test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0
+[0m15:32:10.313698 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_dim_artists_artistName.fc3c0820b5, now test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0)
+[0m15:32:10.313860 [debug] [Thread-2 (]: Began compiling node test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0
+[0m15:32:10.317095 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0"
+[0m15:32:10.317381 [debug] [Thread-2 (]: Began executing node test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0
+[0m15:32:10.317656 [debug] [Thread-2 (]: Finished running node test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0
+[0m15:32:10.317815 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_fct_department_department_name.db34bacfa2
+[0m15:32:10.317979 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.unique_dim_artists_artistAlphaSort.0c6d6091b0, now test.met_final_project.not_null_fct_department_department_name.db34bacfa2)
+[0m15:32:10.318120 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_fct_department_department_name.db34bacfa2
+[0m15:32:10.321126 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_fct_department_department_name.db34bacfa2"
+[0m15:32:10.321462 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_fct_department_department_name.db34bacfa2
+[0m15:32:10.321738 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_fct_department_department_name.db34bacfa2
+[0m15:32:10.321900 [debug] [Thread-2 (]: Began running node test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f
+[0m15:32:10.322071 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_fct_department_department_name.db34bacfa2, now test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f)
+[0m15:32:10.322218 [debug] [Thread-2 (]: Began compiling node test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f
+[0m15:32:10.326824 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f"
+[0m15:32:10.327158 [debug] [Thread-2 (]: Began executing node test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f
+[0m15:32:10.327435 [debug] [Thread-2 (]: Finished running node test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f
+[0m15:32:10.327598 [debug] [Thread-2 (]: Began running node test.met_final_project.unique_fct_department_department_name.254a9182c4
+[0m15:32:10.327768 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.met_final_project.not_null_fct_department_objectsCount.9713f19f8f, now test.met_final_project.unique_fct_department_department_name.254a9182c4)
+[0m15:32:10.327917 [debug] [Thread-2 (]: Began compiling node test.met_final_project.unique_fct_department_department_name.254a9182c4
+[0m15:32:10.330928 [debug] [Thread-2 (]: Writing injected SQL for node "test.met_final_project.unique_fct_department_department_name.254a9182c4"
+[0m15:32:10.331217 [debug] [Thread-2 (]: Began executing node test.met_final_project.unique_fct_department_department_name.254a9182c4
+[0m15:32:10.331491 [debug] [Thread-2 (]: Finished running node test.met_final_project.unique_fct_department_department_name.254a9182c4
+[0m15:32:10.331959 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:32:10.332101 [debug] [MainThread]: Connection 'test.met_final_project.unique_fct_department_department_name.254a9182c4' was left open.
+[0m15:32:10.332230 [debug] [MainThread]: On test.met_final_project.unique_fct_department_department_name.254a9182c4: Close
+[0m15:32:11.457916 [debug] [MainThread]: Command end result
+[0m15:32:11.542883 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/met-data-pipeline/target/manifest.json
+[0m15:32:11.546558 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/met-data-pipeline/target/semantic_manifest.json
+[0m15:32:11.561516 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/met-data-pipeline/target/osi_document.json
+[0m15:32:11.565582 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/Pippa/MEC/met-data-pipeline/target/run_results.json
+[0m15:32:11.572037 [debug] [MainThread]: Acquiring new snowflake connection 'generate_catalog'
+[0m15:32:11.572198 [info ] [MainThread]: Building catalog
+[0m15:32:11.576748 [debug] [ThreadPool]: Acquiring new snowflake connection 'DBT_DB.information_schema'
+[0m15:32:11.582966 [debug] [ThreadPool]: Using snowflake connection "DBT_DB.information_schema"
+[0m15:32:11.583219 [debug] [ThreadPool]: On DBT_DB.information_schema: with tables as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+        case
+            when is_dynamic = 'YES' and table_type = 'BASE TABLE' THEN 'DYNAMIC TABLE'
+            else table_type
+        end as "table_type",
+        comment as "table_comment",
+
+        -- note: this is the _role_ that owns the table
+        table_owner as "table_owner",
+
+        'Clustering Key' as "stats:clustering_key:label",
+        clustering_key as "stats:clustering_key:value",
+        'The key used to cluster this table' as "stats:clustering_key:description",
+        (clustering_key is not null) as "stats:clustering_key:include",
+
+        'Row Count' as "stats:row_count:label",
+        row_count as "stats:row_count:value",
+        'An approximate count of rows in this table' as "stats:row_count:description",
+        (row_count is not null) as "stats:row_count:include",
+
+        'Approximate Size' as "stats:bytes:label",
+        bytes as "stats:bytes:value",
+        'Approximate size of the table as reported by Snowflake' as "stats:bytes:description",
+        (bytes is not null) as "stats:bytes:include",
+
+        'Last Modified' as "stats:last_modified:label",
+        to_varchar(convert_timezone('UTC', last_altered), 'yyyy-mm-dd HH24:MI'||'UTC') as "stats:last_modified:value",
+        'The timestamp for last update/change' as "stats:last_modified:description",
+        (last_altered is not null and table_type in ('BASE TABLE', 'INTERACTIVE TABLE')) as "stats:last_modified:include"
+    from DBT_DB.INFORMATION_SCHEMA.tables
+            where (
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'dim_art' and upper("table_name") = upper('dim_art')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'fct_department' and upper("table_name") = upper('fct_department')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'dim_artists' and upper("table_name") = upper('dim_artists')
+
+                )
+            )
+        ),
+        columns as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+
+        column_name as "column_name",
+        ordinal_position as "column_index",
+        data_type as "column_type",
+        comment as "column_comment"
+    from DBT_DB.INFORMATION_SCHEMA.columns
+            where (
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'dim_art' and upper("table_name") = upper('dim_art')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'fct_department' and upper("table_name") = upper('fct_department')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'MET_OBJECTS' and upper("table_schema") = upper('MET_OBJECTS')
+
+                    and 
+    "table_name" ilike 'dim_artists' and upper("table_name") = upper('dim_artists')
+
+                )
+            )
+        )
+        select *
+    from tables
+    join columns using ("table_database", "table_schema", "table_name")
+    order by "column_index"
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "DBT_DB.information_schema"} */
+[0m15:32:11.583435 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:32:16.367503 [debug] [ThreadPool]: SQL status: SUCCESS 22 in 4.784 seconds
+[0m15:32:16.400541 [debug] [MainThread]: Wrote artifact CatalogArtifact to /Users/Pippa/MEC/met-data-pipeline/target/catalog.json
+[0m15:32:16.438604 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/met-data-pipeline/target/manifest.json
+[0m15:32:16.440492 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/met-data-pipeline/target/semantic_manifest.json
+[0m15:32:16.442234 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/met-data-pipeline/target/osi_document.json
+[0m15:32:16.442410 [info ] [MainThread]: Catalog written to /Users/Pippa/MEC/met-data-pipeline/target/catalog.json
+[0m15:32:16.451096 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 11.303278, "process_in_blocks": "0", "process_kernel_time": 0.286702, "process_mem_max_rss": "200982528", "process_out_blocks": "0", "process_user_time": 1.70088}
+[0m15:32:16.451553 [debug] [MainThread]: Command `dbt docs generate` succeeded at 15:32:16.451498 after 11.30 seconds
+[0m15:32:16.451738 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m15:32:16.451879 [debug] [MainThread]: Connection 'DBT_DB.information_schema' was left open.
+[0m15:32:16.452020 [debug] [MainThread]: On DBT_DB.information_schema: Close
+[0m15:32:16.535483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a6db890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1084a85d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12b954100>]}
+[0m15:32:16.535930 [debug] [MainThread]: Flushing usage events
+[0m15:32:16.678803 [debug] [MainThread]: An error was encountered while trying to flush usage events
