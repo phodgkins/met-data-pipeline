@@ -1,0 +1,609 @@
+[0m20:56:36.708711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104991e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1067e2d50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1067e2c10>]}
+
+
+============================== 20:56:36.713879 | 3f46df4c-e7dd-49bc-b0f7-d3653be0109d ==============================
+[0m20:56:36.713879 [info ] [MainThread]: Running with dbt=1.12.6
+[0m20:56:36.714210 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'version_check': 'True', 'partial_parse': 'True', 'introspect': 'True', 'indirect_selection': 'eager', 'log_path': '/Users/Pippa/MEC/Data-Viz/met_final_project/logs', 'hints_enabled': 'True', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'maximum_seed_size_mib': '1', 'profiles_dir': '/Users/Pippa/.dbt', 'log_cache_events': 'False', 'no_print': 'None', 'debug': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'quiet': 'False', 'warn_error': 'None', 'use_colors': 'True', 'fail_fast': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'target_path': 'None', 'cache_selected_only': 'False'}
+[0m20:56:36.724122 [info ] [MainThread]: dbt version: 1.12.6
+[0m20:56:36.724327 [info ] [MainThread]: python version: 3.14.10
+[0m20:56:36.724457 [info ] [MainThread]: python path: /opt/anaconda3/envs/dbt_env/bin/python3.14
+[0m20:56:36.724577 [info ] [MainThread]: os info: macOS-26.5-arm64-arm-64bit-Mach-O
+[0m20:56:37.262925 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:56:37.263226 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:56:37.263381 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:56:37.381461 [info ] [MainThread]: Using profiles dir at /Users/Pippa/.dbt
+[0m20:56:37.381735 [info ] [MainThread]: Using profiles.yml file at /Users/Pippa/.dbt/profiles.yml
+[0m20:56:37.381879 [info ] [MainThread]: Using dbt_project.yml file at /Users/Pippa/MEC/Data-Viz/met_final_project/dbt_project.yml
+[0m20:56:37.382351 [info ] [MainThread]: adapter type: snowflake
+[0m20:56:37.382565 [info ] [MainThread]: adapter version: 1.12.5
+[0m20:56:37.433249 [info ] [MainThread]: Configuration:
+[0m20:56:37.433629 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:56:37.433784 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:56:37.433915 [info ] [MainThread]: Required dependencies:
+[0m20:56:37.434129 [debug] [MainThread]: Executing "git --help"
+[0m20:56:37.452868 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:56:37.453515 [debug] [MainThread]: STDERR: "b''"
+[0m20:56:37.453689 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:56:37.453854 [info ] [MainThread]: Connection:
+[0m20:56:37.454031 [info ] [MainThread]:   account: ricaayj-qm40462
+[0m20:56:37.454156 [info ] [MainThread]:   user: PHODGKINS
+[0m20:56:37.454271 [info ] [MainThread]:   database: DBT_DB
+[0m20:56:37.454382 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m20:56:37.454488 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m20:56:37.454599 [info ] [MainThread]:   schema: MET_OBJECTS
+[0m20:56:37.454708 [info ] [MainThread]:   authenticator: None
+[0m20:56:37.454811 [info ] [MainThread]:   oauth_client_id: None
+[0m20:56:37.454917 [info ] [MainThread]:   query_tag: None
+[0m20:56:37.455028 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:56:37.455238 [info ] [MainThread]:   host: None
+[0m20:56:37.455354 [info ] [MainThread]:   port: None
+[0m20:56:37.455459 [info ] [MainThread]:   proxy_host: None
+[0m20:56:37.455574 [info ] [MainThread]:   proxy_port: None
+[0m20:56:37.455678 [info ] [MainThread]:   protocol: None
+[0m20:56:37.455780 [info ] [MainThread]:   connect_retries: 1
+[0m20:56:37.455881 [info ] [MainThread]:   connect_timeout: None
+[0m20:56:37.455984 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:56:37.456090 [info ] [MainThread]:   retry_all: False
+[0m20:56:37.456191 [info ] [MainThread]:   insecure_mode: False
+[0m20:56:37.456293 [info ] [MainThread]:   reuse_connections: True
+[0m20:56:37.456396 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:56:37.456498 [info ] [MainThread]:   workload_identity_provider: None
+[0m20:56:37.456598 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m20:56:37.456704 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m20:56:37.457081 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m20:56:37.530435 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:56:37.532227 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:56:37.532413 [debug] [MainThread]: On debug: select 1 as id
+[0m20:56:37.532546 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:56:38.385312 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.853 seconds
+[0m20:56:38.387099 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:56:38.387571 [info ] [MainThread]: [32mAll checks passed![0m
+[0m20:56:38.393237 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.7679195, "process_in_blocks": "0", "process_kernel_time": 0.27449, "process_mem_max_rss": "191021056", "process_out_blocks": "0", "process_user_time": 1.14949}
+[0m20:56:38.394112 [debug] [MainThread]: Command `dbt debug` succeeded at 20:56:38.393948 after 1.77 seconds
+[0m20:56:38.394594 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:56:38.394976 [debug] [MainThread]: On debug: Close
+[0m20:56:38.493129 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115016c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1154eca70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x117118490>]}
+[0m20:56:38.494262 [debug] [MainThread]: Flushing usage events
+[0m20:56:38.631181 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:31:05.229066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107535e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109f6ead0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109f6e850>]}
+
+
+============================== 22:31:05.234837 | 770a6f4f-e9d7-495c-b0dc-8ce6679f8763 ==============================
+[0m22:31:05.234837 [info ] [MainThread]: Running with dbt=1.12.6
+[0m22:31:05.235174 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': '/Users/Pippa/.dbt', 'target_path': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/Pippa/MEC/Data-Viz/met_final_project/logs', 'invocation_command': 'dbt run', 'fail_fast': 'False', 'printer_width': '80', 'log_format': 'default', 'version_check': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'write_json': 'True', 'log_cache_events': 'False', 'hints_enabled': 'True', 'introspect': 'True', 'no_print': 'None', 'empty': 'False', 'indirect_selection': 'eager', 'cache_selected_only': 'False'}
+[0m22:31:05.799654 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:31:05.799966 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:31:05.800128 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:31:05.988122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e602190>]}
+[0m22:31:06.019310 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eaba360>]}
+[0m22:31:06.020215 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m22:31:06.091383 [debug] [MainThread]: checksum: 4505caf72fbeb87cdeefcde4129f8737b6b9bd8cb3396f863e829cfd3bfa78e4, vars: {}, profile: met_final_project, target: dev, version: 1.12.6
+[0m22:31:06.091960 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m22:31:06.092163 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e839c50>]}
+[0m22:31:06.959554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ee7af30>]}
+[0m22:31:07.012371 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m22:31:07.015482 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m22:31:07.029563 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m22:31:07.036474 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f4da190>]}
+[0m22:31:07.036730 [info ] [MainThread]: Found 3 models, 12 data tests, 679 macros
+[0m22:31:07.036892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f57cc80>]}
+[0m22:31:07.037950 [info ] [MainThread]: 
+[0m22:31:07.038117 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m22:31:07.038247 [info ] [MainThread]: 
+[0m22:31:07.038490 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m22:31:07.040704 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m22:31:07.047558 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m22:31:07.047725 [debug] [ThreadPool]: On list_DBT_DB: show terse schemas in database DBT_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+[0m22:31:07.047861 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:31:08.331002 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 1.283 seconds
+[0m22:31:08.334410 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DBT_DB, now create_DBT_DB_MET_OBJECTS)
+[0m22:31:08.335165 [debug] [ThreadPool]: Creating schema "database: "DBT_DB"
+schema: "MET_OBJECTS"
+"
+[0m22:31:08.338293 [debug] [ThreadPool]: Using snowflake connection "create_DBT_DB_MET_OBJECTS"
+[0m22:31:08.338534 [debug] [ThreadPool]: On create_DBT_DB_MET_OBJECTS: create schema if not exists DBT_DB.MET_OBJECTS
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "create_DBT_DB_MET_OBJECTS"} */
+[0m22:31:09.225507 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.886 seconds
+[0m22:31:09.229733 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_DBT_DB_MET_OBJECTS, now list_DBT_DB_MET_OBJECTS)
+[0m22:31:09.241022 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m22:31:09.241355 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show objects in DBT_DB.MET_OBJECTS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */;
+[0m22:31:10.938529 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.697 seconds
+[0m22:31:10.947543 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m22:31:10.947879 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show user functions in DBT_DB.MET_OBJECTS
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */
+[0m22:31:11.044758 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.096 seconds
+[0m22:31:11.047987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f75fad0>]}
+[0m22:31:11.053258 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_art
+[0m22:31:11.053647 [info ] [Thread-2 (]: 1 of 3 START sql view model MET_OBJECTS.dim_art ................................ [RUN]
+[0m22:31:11.053944 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_MET_OBJECTS, now model.met_final_project.dim_art)
+[0m22:31:11.054146 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_art
+[0m22:31:11.058066 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_art"
+[0m22:31:11.058740 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_art
+[0m22:31:11.079339 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_art"
+[0m22:31:11.080280 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_art"
+[0m22:31:11.080514 [debug] [Thread-2 (]: On model.met_final_project.dim_art: create or replace   view DBT_DB.MET_OBJECTS.dim_art
+  
+  
+  
+  
+  as (
+    -- models/marts/dim_articles.sql
+SELECT
+    OBJECT_ID as object_id,
+    IS_HIGHLIGHT as isHighlight,
+    IS_PUBLIC_DOMAIN as isPublicDomain,
+    OBJECT_NAME as objectName,
+    title,
+    culture,
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    OBJECT_BEGIN_DATE as objectBeginDate,
+    OBJECT_END_DATE as objectEndDate,
+    medium,
+    dimensions,
+    classification,
+    department
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE 
+    OBJECT_ID IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_art"} */;
+[0m22:31:11.763557 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.682 seconds
+[0m22:31:11.785924 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107a810d0>]}
+[0m22:31:11.786411 [info ] [Thread-2 (]: 1 of 3 OK created sql view model MET_OBJECTS.dim_art ........................... [[32mSUCCESS 1[0m in 0.73s]
+[0m22:31:11.787088 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_art
+[0m22:31:11.787514 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_artists
+[0m22:31:11.787773 [info ] [Thread-2 (]: 2 of 3 START sql view model MET_OBJECTS.dim_artists ............................ [RUN]
+[0m22:31:11.788097 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_art, now model.met_final_project.dim_artists)
+[0m22:31:11.788409 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_artists
+[0m22:31:11.789102 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_artists"
+[0m22:31:11.789746 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_artists
+[0m22:31:11.790971 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_artists"
+[0m22:31:11.791607 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_artists"
+[0m22:31:11.791827 [debug] [Thread-2 (]: On model.met_final_project.dim_artists: create or replace   view DBT_DB.MET_OBJECTS.dim_artists
+  
+  
+  
+  
+  as (
+    -- models/marts/fct_weather.sql
+SELECT DISTINCT
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    ARTIST_DISPLAY_NAME as artistName,
+    ARTIST_NATIONALITY as artistNationality,
+    ARTIST_BEGIN_DATE as artistBeginDate,
+    ARTIST_END_DATE as artistEndDate
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE
+    ARTIST_ALPHA_SORT IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_artists"} */;
+[0m22:31:13.316918 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.525 seconds
+[0m22:31:13.322993 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f72b1b0>]}
+[0m22:31:13.323579 [info ] [Thread-2 (]: 2 of 3 OK created sql view model MET_OBJECTS.dim_artists ....................... [[32mSUCCESS 1[0m in 1.53s]
+[0m22:31:13.323971 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_artists
+[0m22:31:13.324219 [debug] [Thread-2 (]: Began running node model.met_final_project.fct_department
+[0m22:31:13.324555 [info ] [Thread-2 (]: 3 of 3 START sql view model MET_OBJECTS.fct_department ......................... [RUN]
+[0m22:31:13.324861 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_artists, now model.met_final_project.fct_department)
+[0m22:31:13.325108 [debug] [Thread-2 (]: Began compiling node model.met_final_project.fct_department
+[0m22:31:13.326601 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.fct_department"
+[0m22:31:13.327167 [debug] [Thread-2 (]: Began executing node model.met_final_project.fct_department
+[0m22:31:13.329175 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.fct_department"
+[0m22:31:13.329807 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.fct_department"
+[0m22:31:13.330022 [debug] [Thread-2 (]: On model.met_final_project.fct_department: create or replace   view DBT_DB.MET_OBJECTS.fct_department
+  
+  
+  
+  
+  as (
+    -- models/staging/stg_articles.sql
+SELECT 
+    department,
+    COUNT(object_id) as objectsCount,
+    MIN(objectBeginDate) as departmentDateRangeBegin,
+    MAX(objectEndDate) as departmentDateRangeEnd
+FROM DBT_DB.MET_OBJECTS.dim_art
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.fct_department"} */;
+[0m22:31:13.923258 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c8c58f-010a-299e-0012-8a7a0022b222
+[0m22:31:13.923867 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 000979 (42601): SQL compilation error:
+[DIM_ART.DEPARTMENT] is not a valid group by expression
+[0m22:31:13.929305 [debug] [Thread-2 (]: Database Error in model fct_department (models/marts/fct_department.sql)
+  000979 (42601): SQL compilation error:
+  [DIM_ART.DEPARTMENT] is not a valid group by expression
+  compiled code at target/run/met_final_project/models/marts/fct_department.sql
+[0m22:31:13.929683 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '770a6f4f-e9d7-495c-b0dc-8ce6679f8763', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f7cc6d0>]}
+[0m22:31:13.930083 [error] [Thread-2 (]: 3 of 3 ERROR creating sql view model MET_OBJECTS.fct_department ................ [[31mERROR[0m in 0.60s]
+[0m22:31:13.930427 [debug] [Thread-2 (]: Finished running node model.met_final_project.fct_department
+[0m22:31:13.930702 [debug] [Thread-5 (]: Marking all children of 'model.met_final_project.fct_department' to be skipped because of status 'error'.  Reason: Database Error in model fct_department (models/marts/fct_department.sql)
+  000979 (42601): SQL compilation error:
+  [DIM_ART.DEPARTMENT] is not a valid group by expression
+  compiled code at target/run/met_final_project/models/marts/fct_department.sql.
+[0m22:31:13.931881 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:31:13.932061 [debug] [MainThread]: Connection 'model.met_final_project.fct_department' was left open.
+[0m22:31:13.932221 [debug] [MainThread]: On model.met_final_project.fct_department: Close
+[0m22:31:14.013327 [info ] [MainThread]: 
+[0m22:31:14.014221 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 6.97 seconds (6.97s).
+[0m22:31:14.015790 [debug] [MainThread]: Command end result
+[0m22:31:14.053641 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m22:31:14.055850 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m22:31:14.057692 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m22:31:14.062854 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/Pippa/MEC/Data-Viz/met_final_project/target/run_results.json
+[0m22:31:14.063075 [info ] [MainThread]: 
+[0m22:31:14.063295 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m22:31:14.063469 [info ] [MainThread]: 
+[0m22:31:14.063681 [error] [MainThread]: [[31mERROR[0m]: in model fct_department (models/marts/fct_department.sql)
+[0m22:31:14.063882 [error] [MainThread]:   Database Error in model fct_department (models/marts/fct_department.sql)
+  000979 (42601): SQL compilation error:
+  [DIM_ART.DEPARTMENT] is not a valid group by expression
+  compiled code at target/run/met_final_project/models/marts/fct_department.sql
+[0m22:31:14.064048 [info ] [MainThread]: 
+[0m22:31:14.064226 [info ] [MainThread]:   compiled code at target/compiled/met_final_project/models/marts/fct_department.sql
+[0m22:31:14.064378 [info ] [MainThread]: 
+[0m22:31:14.064552 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m22:31:14.067930 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 8.898727, "process_in_blocks": "0", "process_kernel_time": 0.333785, "process_mem_max_rss": "213532672", "process_out_blocks": "0", "process_user_time": 2.232801}
+[0m22:31:14.068498 [debug] [MainThread]: Command `dbt run` failed at 22:31:14.068432 after 8.90 seconds
+[0m22:31:14.068782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109fe8440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109c3a270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109f3d8b0>]}
+[0m22:31:14.068988 [debug] [MainThread]: Flushing usage events
+[0m22:31:14.190152 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:32:19.595444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11039de80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11316ead0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11316e850>]}
+
+
+============================== 22:32:19.600775 | 270294c8-d7f4-4dc1-b10c-65d4e9e07f65 ==============================
+[0m22:32:19.600775 [info ] [MainThread]: Running with dbt=1.12.6
+[0m22:32:19.601095 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'version_check': 'True', 'log_format': 'default', 'quiet': 'False', 'warn_error': 'None', 'maximum_seed_size_mib': '1', 'profiles_dir': '/Users/Pippa/.dbt', 'debug': 'False', 'log_cache_events': 'False', 'invocation_command': 'dbt run', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'printer_width': '80', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_path': '/Users/Pippa/MEC/Data-Viz/met_final_project/logs', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'empty': 'False', 'static_parser': 'True', 'fail_fast': 'False'}
+[0m22:32:20.134025 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m22:32:20.134326 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m22:32:20.134488 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m22:32:20.266194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x126902190>]}
+[0m22:32:20.297329 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x126ebe360>]}
+[0m22:32:20.298610 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m22:32:20.373824 [debug] [MainThread]: checksum: 4505caf72fbeb87cdeefcde4129f8737b6b9bd8cb3396f863e829cfd3bfa78e4, vars: {}, profile: met_final_project, target: dev, version: 1.12.6
+[0m22:32:20.498431 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m22:32:20.498860 [debug] [MainThread]: Partial parsing: updated file: met_final_project://models/marts/fct_department.sql
+[0m22:32:20.774199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1272a3a50>]}
+[0m22:32:20.824826 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m22:32:20.826871 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m22:32:20.838329 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m22:32:20.844631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cb5da90>]}
+[0m22:32:20.844882 [info ] [MainThread]: Found 3 models, 12 data tests, 679 macros
+[0m22:32:20.845060 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cafbbd0>]}
+[0m22:32:20.846106 [info ] [MainThread]: 
+[0m22:32:20.846270 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m22:32:20.846399 [info ] [MainThread]: 
+[0m22:32:20.846660 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m22:32:20.848927 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m22:32:20.855619 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m22:32:20.855781 [debug] [ThreadPool]: On list_DBT_DB: show terse schemas in database DBT_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+[0m22:32:20.855914 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:32:21.461076 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.605 seconds
+[0m22:32:21.465933 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DBT_DB, now list_DBT_DB_MET_OBJECTS)
+[0m22:32:21.475022 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m22:32:21.475250 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show objects in DBT_DB.MET_OBJECTS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */;
+[0m22:32:21.629957 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.154 seconds
+[0m22:32:21.638913 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m22:32:21.639248 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show user functions in DBT_DB.MET_OBJECTS
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */
+[0m22:32:21.728569 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.089 seconds
+[0m22:32:21.733433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cc67a00>]}
+[0m22:32:21.737602 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_art
+[0m22:32:21.738050 [info ] [Thread-2 (]: 1 of 3 START sql view model MET_OBJECTS.dim_art ................................ [RUN]
+[0m22:32:21.738378 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_MET_OBJECTS, now model.met_final_project.dim_art)
+[0m22:32:21.738863 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_art
+[0m22:32:21.742300 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_art"
+[0m22:32:21.743557 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_art
+[0m22:32:21.762995 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_art"
+[0m22:32:21.763776 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_art"
+[0m22:32:21.764013 [debug] [Thread-2 (]: On model.met_final_project.dim_art: create or replace   view DBT_DB.MET_OBJECTS.dim_art
+  
+  
+  
+  
+  as (
+    -- models/marts/dim_articles.sql
+SELECT
+    OBJECT_ID as object_id,
+    IS_HIGHLIGHT as isHighlight,
+    IS_PUBLIC_DOMAIN as isPublicDomain,
+    OBJECT_NAME as objectName,
+    title,
+    culture,
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    OBJECT_BEGIN_DATE as objectBeginDate,
+    OBJECT_END_DATE as objectEndDate,
+    medium,
+    dimensions,
+    classification,
+    department
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE 
+    OBJECT_ID IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_art"} */;
+[0m22:32:22.060676 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.296 seconds
+[0m22:32:22.083326 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cbe4650>]}
+[0m22:32:22.083888 [info ] [Thread-2 (]: 1 of 3 OK created sql view model MET_OBJECTS.dim_art ........................... [[32mSUCCESS 1[0m in 0.34s]
+[0m22:32:22.084487 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_art
+[0m22:32:22.084747 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_artists
+[0m22:32:22.085064 [info ] [Thread-2 (]: 2 of 3 START sql view model MET_OBJECTS.dim_artists ............................ [RUN]
+[0m22:32:22.085378 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_art, now model.met_final_project.dim_artists)
+[0m22:32:22.085583 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_artists
+[0m22:32:22.086187 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_artists"
+[0m22:32:22.086575 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_artists
+[0m22:32:22.087791 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_artists"
+[0m22:32:22.088761 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_artists"
+[0m22:32:22.089122 [debug] [Thread-2 (]: On model.met_final_project.dim_artists: create or replace   view DBT_DB.MET_OBJECTS.dim_artists
+  
+  
+  
+  
+  as (
+    -- models/marts/fct_weather.sql
+SELECT DISTINCT
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    ARTIST_DISPLAY_NAME as artistName,
+    ARTIST_NATIONALITY as artistNationality,
+    ARTIST_BEGIN_DATE as artistBeginDate,
+    ARTIST_END_DATE as artistEndDate
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE
+    ARTIST_ALPHA_SORT IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_artists"} */;
+[0m22:32:22.516641 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.427 seconds
+[0m22:32:22.521815 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cc4e150>]}
+[0m22:32:22.523285 [info ] [Thread-2 (]: 2 of 3 OK created sql view model MET_OBJECTS.dim_artists ....................... [[32mSUCCESS 1[0m in 0.44s]
+[0m22:32:22.524367 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_artists
+[0m22:32:22.525040 [debug] [Thread-2 (]: Began running node model.met_final_project.fct_department
+[0m22:32:22.525614 [info ] [Thread-2 (]: 3 of 3 START sql view model MET_OBJECTS.fct_department ......................... [RUN]
+[0m22:32:22.525902 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_artists, now model.met_final_project.fct_department)
+[0m22:32:22.526132 [debug] [Thread-2 (]: Began compiling node model.met_final_project.fct_department
+[0m22:32:22.528147 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.fct_department"
+[0m22:32:22.528742 [debug] [Thread-2 (]: Began executing node model.met_final_project.fct_department
+[0m22:32:22.530498 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.fct_department"
+[0m22:32:22.531375 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.fct_department"
+[0m22:32:22.531602 [debug] [Thread-2 (]: On model.met_final_project.fct_department: create or replace   view DBT_DB.MET_OBJECTS.fct_department
+  
+  
+  
+  
+  as (
+    -- models/staging/stg_articles.sql
+SELECT 
+    department,
+    COUNT(object_id) as objectsCount,
+    MIN(objectBeginDate) as departmentDateRangeBegin,
+    MAX(objectEndDate) as departmentDateRangeEnd
+FROM DBT_DB.MET_OBJECTS.dim_art
+WHERE department IS NOT NULL
+GROUP BY department
+  )
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.fct_department"} */;
+[0m22:32:22.986795 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.455 seconds
+[0m22:32:22.991017 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '270294c8-d7f4-4dc1-b10c-65d4e9e07f65', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13cc29630>]}
+[0m22:32:22.992615 [info ] [Thread-2 (]: 3 of 3 OK created sql view model MET_OBJECTS.fct_department .................... [[32mSUCCESS 1[0m in 0.46s]
+[0m22:32:22.993164 [debug] [Thread-2 (]: Finished running node model.met_final_project.fct_department
+[0m22:32:22.993961 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:32:22.994172 [debug] [MainThread]: Connection 'model.met_final_project.fct_department' was left open.
+[0m22:32:22.994352 [debug] [MainThread]: On model.met_final_project.fct_department: Close
+[0m22:32:23.087638 [info ] [MainThread]: 
+[0m22:32:23.088512 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 2.24 seconds (2.24s).
+[0m22:32:23.090194 [debug] [MainThread]: Command end result
+[0m22:32:23.131437 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m22:32:23.133654 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m22:32:23.135468 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m22:32:23.140735 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/Pippa/MEC/Data-Viz/met_final_project/target/run_results.json
+[0m22:32:23.140967 [info ] [MainThread]: 
+[0m22:32:23.141204 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:32:23.141387 [info ] [MainThread]: 
+[0m22:32:23.141584 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m22:32:23.145139 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.598854, "process_in_blocks": "0", "process_kernel_time": 0.286326, "process_mem_max_rss": "209420288", "process_out_blocks": "0", "process_user_time": 1.748407}
+[0m22:32:23.145588 [debug] [MainThread]: Command `dbt run` succeeded at 22:32:23.145528 after 3.60 seconds
+[0m22:32:23.145833 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13c952350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x13c953150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1131e8440>]}
+[0m22:32:23.146042 [debug] [MainThread]: Flushing usage events
+[0m22:32:23.253184 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:37:59.240737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108d7de80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c56aad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c56a850>]}
+
+
+============================== 11:37:59.246507 | d39ee0b5-6a27-4199-97dc-74f7224fcf2b ==============================
+[0m11:37:59.246507 [info ] [MainThread]: Running with dbt=1.12.6
+[0m11:37:59.246886 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'hints_enabled': 'True', 'static_parser': 'True', 'no_print': 'None', 'partial_parse': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'write_json': 'True', 'quiet': 'False', 'invocation_command': 'dbt run', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'empty': 'False', 'indirect_selection': 'eager', 'log_path': '/Users/Pippa/MEC/Data-Viz/met_final_project/logs', 'fail_fast': 'False', 'profiles_dir': '/Users/Pippa/.dbt', 'printer_width': '80', 'version_check': 'True', 'introspect': 'True', 'use_colors': 'True', 'warn_error': 'None', 'cache_selected_only': 'False'}
+[0m11:37:59.916203 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:37:59.916669 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:37:59.916882 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:38:00.119870 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11f802190>]}
+[0m11:38:00.152089 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11fcba360>]}
+[0m11:38:00.152917 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m11:38:00.228706 [debug] [MainThread]: checksum: 4505caf72fbeb87cdeefcde4129f8737b6b9bd8cb3396f863e829cfd3bfa78e4, vars: {}, profile: met_final_project, target: dev, version: 1.12.6
+[0m11:38:00.290439 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m11:38:00.290787 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a2a2550>]}
+[0m11:38:01.136360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147a25040>]}
+[0m11:38:01.186314 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m11:38:01.189513 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m11:38:01.202822 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m11:38:01.210397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147aa0910>]}
+[0m11:38:01.210659 [info ] [MainThread]: Found 3 models, 12 data tests, 679 macros
+[0m11:38:01.210822 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a4842c0>]}
+[0m11:38:01.211881 [info ] [MainThread]: 
+[0m11:38:01.212061 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:38:01.212195 [info ] [MainThread]: 
+[0m11:38:01.212454 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m11:38:01.214684 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DBT_DB'
+[0m11:38:01.221410 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB"
+[0m11:38:01.221582 [debug] [ThreadPool]: On list_DBT_DB: show terse schemas in database DBT_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB"} */
+[0m11:38:01.221714 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:38:01.883917 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.662 seconds
+[0m11:38:01.886831 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DBT_DB, now list_DBT_DB_MET_OBJECTS)
+[0m11:38:01.896201 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m11:38:01.896442 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show objects in DBT_DB.MET_OBJECTS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */;
+[0m11:38:02.092011 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.195 seconds
+[0m11:38:02.100441 [debug] [ThreadPool]: Using snowflake connection "list_DBT_DB_MET_OBJECTS"
+[0m11:38:02.100667 [debug] [ThreadPool]: On list_DBT_DB_MET_OBJECTS: show user functions in DBT_DB.MET_OBJECTS
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "connection_name": "list_DBT_DB_MET_OBJECTS"} */
+[0m11:38:02.227908 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.127 seconds
+[0m11:38:02.232927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147bb8890>]}
+[0m11:38:02.235806 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_art
+[0m11:38:02.236236 [info ] [Thread-2 (]: 1 of 3 START sql table model MET_OBJECTS.dim_art ............................... [RUN]
+[0m11:38:02.236549 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_DBT_DB_MET_OBJECTS, now model.met_final_project.dim_art)
+[0m11:38:02.236764 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_art
+[0m11:38:02.240254 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_art"
+[0m11:38:02.240872 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_art
+[0m11:38:02.251793 [debug] [Thread-2 (]:  adapter: Dropping relation "DBT_DB"."MET_OBJECTS"."DIM_ART" because it is a view and target relation DBT_DB.MET_OBJECTS.dim_art is of type table.
+[0m11:38:02.256212 [debug] [Thread-2 (]: Applying DROP to: "DBT_DB"."MET_OBJECTS"."DIM_ART"
+[0m11:38:02.321535 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_art"
+[0m11:38:02.321804 [debug] [Thread-2 (]: On model.met_final_project.dim_art: drop view if exists "DBT_DB"."MET_OBJECTS"."DIM_ART" cascade
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_art"} */
+[0m11:38:02.521645 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.199 seconds
+[0m11:38:02.538018 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_art"
+[0m11:38:02.538925 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_art"
+[0m11:38:02.539170 [debug] [Thread-2 (]: On model.met_final_project.dim_art: create or replace transient table DBT_DB.MET_OBJECTS.dim_art
+    
+    
+    
+    
+    
+
+    as (-- models/marts/dim_articles.sql
+SELECT
+    OBJECT_ID as object_id,
+    IS_HIGHLIGHT as isHighlight,
+    IS_PUBLIC_DOMAIN as isPublicDomain,
+    OBJECT_NAME as objectName,
+    title,
+    culture,
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    OBJECT_BEGIN_DATE as objectBeginDate,
+    OBJECT_END_DATE as objectEndDate,
+    medium,
+    dimensions,
+    classification,
+    department
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE 
+    OBJECT_ID IS NOT NULL
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_art"} */;
+[0m11:38:04.486657 [debug] [Thread-2 (]: SQL status: SUCCESS 448203 in 1.947 seconds
+[0m11:38:04.508144 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093810d0>]}
+[0m11:38:04.508595 [info ] [Thread-2 (]: 1 of 3 OK created sql table model MET_OBJECTS.dim_art .......................... [[32mSUCCESS 448203[0m in 2.27s]
+[0m11:38:04.508971 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_art
+[0m11:38:04.509235 [debug] [Thread-2 (]: Began running node model.met_final_project.dim_artists
+[0m11:38:04.509866 [info ] [Thread-2 (]: 2 of 3 START sql table model MET_OBJECTS.dim_artists ........................... [RUN]
+[0m11:38:04.510544 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_art, now model.met_final_project.dim_artists)
+[0m11:38:04.510902 [debug] [Thread-2 (]: Began compiling node model.met_final_project.dim_artists
+[0m11:38:04.511506 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.dim_artists"
+[0m11:38:04.511917 [debug] [Thread-2 (]: Began executing node model.met_final_project.dim_artists
+[0m11:38:04.512784 [debug] [Thread-2 (]:  adapter: Dropping relation "DBT_DB"."MET_OBJECTS"."DIM_ARTISTS" because it is a view and target relation DBT_DB.MET_OBJECTS.dim_artists is of type table.
+[0m11:38:04.514093 [debug] [Thread-2 (]: Applying DROP to: "DBT_DB"."MET_OBJECTS"."DIM_ARTISTS"
+[0m11:38:04.514605 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_artists"
+[0m11:38:04.514810 [debug] [Thread-2 (]: On model.met_final_project.dim_artists: drop view if exists "DBT_DB"."MET_OBJECTS"."DIM_ARTISTS" cascade
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_artists"} */
+[0m11:38:05.184224 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.669 seconds
+[0m11:38:05.188662 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.dim_artists"
+[0m11:38:05.191106 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.dim_artists"
+[0m11:38:05.191423 [debug] [Thread-2 (]: On model.met_final_project.dim_artists: create or replace transient table DBT_DB.MET_OBJECTS.dim_artists
+    
+    
+    
+    
+    
+
+    as (-- models/marts/fct_weather.sql
+SELECT DISTINCT
+    ARTIST_ALPHA_SORT as artistAlphaSort,
+    ARTIST_DISPLAY_NAME as artistName,
+    ARTIST_NATIONALITY as artistNationality,
+    ARTIST_BEGIN_DATE as artistBeginDate,
+    ARTIST_END_DATE as artistEndDate
+FROM 
+    fivetran.S3.RAW_METOBJECTS
+WHERE
+    ARTIST_ALPHA_SORT IS NOT NULL
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.dim_artists"} */;
+[0m11:38:05.992127 [debug] [Thread-2 (]: SQL status: SUCCESS 57868 in 0.800 seconds
+[0m11:38:05.997151 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147b02850>]}
+[0m11:38:05.997675 [info ] [Thread-2 (]: 2 of 3 OK created sql table model MET_OBJECTS.dim_artists ...................... [[32mSUCCESS 57868[0m in 1.49s]
+[0m11:38:05.998063 [debug] [Thread-2 (]: Finished running node model.met_final_project.dim_artists
+[0m11:38:05.998309 [debug] [Thread-2 (]: Began running node model.met_final_project.fct_department
+[0m11:38:05.998609 [info ] [Thread-2 (]: 3 of 3 START sql table model MET_OBJECTS.fct_department ........................ [RUN]
+[0m11:38:05.998870 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.met_final_project.dim_artists, now model.met_final_project.fct_department)
+[0m11:38:05.999079 [debug] [Thread-2 (]: Began compiling node model.met_final_project.fct_department
+[0m11:38:06.000486 [debug] [Thread-2 (]: Writing injected SQL for node "model.met_final_project.fct_department"
+[0m11:38:06.001004 [debug] [Thread-2 (]: Began executing node model.met_final_project.fct_department
+[0m11:38:06.001861 [debug] [Thread-2 (]:  adapter: Dropping relation "DBT_DB"."MET_OBJECTS"."FCT_DEPARTMENT" because it is a view and target relation DBT_DB.MET_OBJECTS.fct_department is of type table.
+[0m11:38:06.002702 [debug] [Thread-2 (]: Applying DROP to: "DBT_DB"."MET_OBJECTS"."FCT_DEPARTMENT"
+[0m11:38:06.003191 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.fct_department"
+[0m11:38:06.003555 [debug] [Thread-2 (]: On model.met_final_project.fct_department: drop view if exists "DBT_DB"."MET_OBJECTS"."FCT_DEPARTMENT" cascade
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.fct_department"} */
+[0m11:38:06.169105 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.165 seconds
+[0m11:38:06.172892 [debug] [Thread-2 (]: Writing runtime sql for node "model.met_final_project.fct_department"
+[0m11:38:06.175903 [debug] [Thread-2 (]: Using snowflake connection "model.met_final_project.fct_department"
+[0m11:38:06.176246 [debug] [Thread-2 (]: On model.met_final_project.fct_department: create or replace transient table DBT_DB.MET_OBJECTS.fct_department
+    
+    
+    
+    
+    
+
+    as (-- models/staging/stg_articles.sql
+SELECT 
+    department,
+    COUNT(object_id) as objectsCount,
+    MIN(objectBeginDate) as departmentDateRangeBegin,
+    MAX(objectEndDate) as departmentDateRangeEnd
+FROM DBT_DB.MET_OBJECTS.dim_art
+WHERE department IS NOT NULL
+GROUP BY department
+    )
+
+/* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "met_final_project", "target_name": "dev", "node_id": "model.met_final_project.fct_department"} */;
+[0m11:38:06.938900 [debug] [Thread-2 (]: SQL status: SUCCESS 20 in 0.762 seconds
+[0m11:38:06.943371 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd39ee0b5-6a27-4199-97dc-74f7224fcf2b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12a2606d0>]}
+[0m11:38:06.943921 [info ] [Thread-2 (]: 3 of 3 OK created sql table model MET_OBJECTS.fct_department ................... [[32mSUCCESS 20[0m in 0.94s]
+[0m11:38:06.944285 [debug] [Thread-2 (]: Finished running node model.met_final_project.fct_department
+[0m11:38:06.945437 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:38:06.945615 [debug] [MainThread]: Connection 'model.met_final_project.fct_department' was left open.
+[0m11:38:06.945778 [debug] [MainThread]: On model.met_final_project.fct_department: Close
+[0m11:38:07.119137 [info ] [MainThread]: 
+[0m11:38:07.120178 [info ] [MainThread]: Finished running 3 table models in 0 hours 0 minutes and 5.91 seconds (5.91s).
+[0m11:38:07.121828 [debug] [MainThread]: Command end result
+[0m11:38:07.157409 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/manifest.json
+[0m11:38:07.159751 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/Pippa/MEC/Data-Viz/met_final_project/target/semantic_manifest.json
+[0m11:38:07.161704 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/Pippa/MEC/Data-Viz/met_final_project/target/osi_document.json
+[0m11:38:07.166882 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/Pippa/MEC/Data-Viz/met_final_project/target/run_results.json
+[0m11:38:07.167087 [info ] [MainThread]: 
+[0m11:38:07.167304 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:38:07.167490 [info ] [MainThread]: 
+[0m11:38:07.167674 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m11:38:07.179798 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 8.001271, "process_in_blocks": "0", "process_kernel_time": 0.376717, "process_mem_max_rss": "208224256", "process_out_blocks": "0", "process_user_time": 2.389418}
+[0m11:38:07.180272 [debug] [MainThread]: Command `dbt run` succeeded at 11:38:07.180210 after 8.00 seconds
+[0m11:38:07.180496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c23a270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x147adf930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1479e78f0>]}
+[0m11:38:07.180701 [debug] [MainThread]: Flushing usage events
+[0m11:38:07.304983 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,65 @@
+# models/marts/schema.yml
+
+version: 2
+
+models:
+  - name: dim_art
+    description: "Basic article information for each art object"
+    columns:
+      - name: object_id
+        description: "Primary Key for this table."
+        tests:
+          - not_null
+          - unique
+      - name: isHighlight
+        description: "Boolean indicating if the piece is considered a highlight of the museum"
+      - name: isPublicDomain
+        description: "Boolean indicating if the piece is in the public domain"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0,1]
+      - name: objectName
+        description: "Name of the object"
+      - name: title
+        description: "Official title of the object"
+        tests:
+          - not_null
+      - name: culture
+        description: "Text description of the source culture"
+      - name: artistAlphaSort
+        description: "artist name, Artist primary key"
+      - name: objectBeginDate
+        description: "Date of earliest possible date of object"
+      - name: objectEndDate
+        description: "Date of latest possible date of object"
+      - name: medium
+        description: "Art medium of object"
+      - name: dimensions
+        description: "Dimension of the art"
+      - name: classification
+        description: "Object classification/type"
+      - name: department
+        description: "Department name"
+        tests:
+          - not_null  
+
+  - name: dim_artists
+    description: "All unique artists with pieces in the collection"
+    columns:
+      - name: artistAlphaSort
+        description: "Name of Artist lastnameFirstname format"
+        tests:
+          - not_null
+          - unique
+      - name: artistName
+        description: "Name of Artist"
+        tests:
+          - not_null
+      - name: artistNationality
+        description: "Nationality of artist"
+      - name: artistBeginDate
+        description: "Year the artist began their career"
+      - name: artistEndDate
+        description: "Year the artist ended their career"

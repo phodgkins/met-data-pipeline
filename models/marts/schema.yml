@@ -1,0 +1,20 @@
+
+version: 2
+
+models:
+  - name: fct_department
+    description: "Department collated information"
+    columns:
+      - name: department_name
+        description: "Name of the department, primary key"
+        data_tests:
+          - not_null
+          - unique
+      - name: objectsCount
+        description: "Number of objects held in the department"
+        data_tests:
+          - not_null
+      - name: departmentDateRangeBegin
+        description: "Earliest date of objects in the department"
+      - name: departmentDateRangeEnd
+        description: "Latest date of objects in the department"
